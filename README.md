@@ -2,6 +2,8 @@
 
 Desenvolvedor apaixonado por tecnologia e Inteligência Artificial. Atualmente focado em expandir meus conhecimentos em computação em nuvem e aprendizagem de máquina.
 
+Concluí o programa **ONE (Oracle Next Education + Alura)** e participei do Hackathon pela NoCountry, onde desenvolvemos o MediFlow, um agente de IA para triagem de documentos clínicos.
+
 ## 🛠️ Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -10,8 +12,15 @@ Desenvolvedor apaixonado por tecnologia e Inteligência Artificial. Atualmente f
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/OCI-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## ☁️ Cloud
+
+- **OCI (Oracle Cloud Infrastructure):** armazenamento de objetos com o Object Storage (camada Always Free), usado no MediFlow. Certificado como AI Foundations Associate.
+- **AWS:** conhecimento na plataforma de nuvem da Amazon.
+- **Armazenamento compatível com S3:** SeaweedFS no Docker, acessado com `boto3`, para testar a nuvem localmente.
+- **Publicação de aplicações:** deploy no Streamlit Community Cloud.
 
 ## 🚀 Projeto em destaque: MediFlow
 
@@ -35,3 +44,4 @@ Agente de IA que lê documentos clínicos (PDF, imagem ou texto), extrai os dado
 ## 🤝 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](LINK_DO_SEU_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu.email@exemplo.com)
